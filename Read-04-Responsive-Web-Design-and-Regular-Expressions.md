@@ -6,7 +6,7 @@ https://cssgridgarden.com/
 Grid allows you to specify the number and spacing of columns and rows in a grid container. You can use those columns to place content exactly where you need it to be.
 
 ## RegExr and Regex
-https://regexr.com/
+https://regexr.com/  
 [Regex tutorial](https://medium.com/factory-mind/regex-tutorial-a-simple-cheatsheet-by-examples-649dc1c3f285)  
 
 Regular expressions (regex or regexp) are extremely useful in extracting information from any text by searching for one or more matches of a specific search pattern (i.e. a specific sequence of ASCII or unicode characters).
